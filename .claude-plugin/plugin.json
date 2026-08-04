@@ -1,6 +1,6 @@
 {
   "name": "thinking-skills",
-  "description": "28 eval-informed thinking skills and mental models for Claude Code",
+  "description": "28 eval-informed mental models and critical-thinking skills for Claude Code, GitHub Copilot, Codex, Cursor, and other Agent Skills-compatible tools",
   "version": "1.0.0",
   "author": {
     "name": "TJ Boudreaux",
@@ -19,5 +19,6 @@
     "cognitive-bias",
     "strategic-thinking",
     "problem-solving"
-  ]
+  ],
+  "skills": ["skills/"]
 }
